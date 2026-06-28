@@ -29,7 +29,6 @@ public class Estudiante {
         System.out.println("Nombre: " + nombre);
         System.out.println("Edad: " + edad);
         System.out.println("Institucion: " + institucion);
-        System.out.println("---------------------------");
     }
 
     public static void mostrarTotalEstudiantes() {
